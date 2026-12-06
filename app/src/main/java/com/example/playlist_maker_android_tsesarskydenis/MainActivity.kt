@@ -46,6 +46,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.statusBars
+import android.content.Intent
 
 
 class MainActivity : ComponentActivity() {
@@ -125,11 +126,8 @@ class MainActivity : ComponentActivity() {
                                     title = "Поиск",
                                     icon = Icons.Default.Search,
                                     onClick = {
-                                        Toast.makeText(
-                                            context,
-                                            "Нажата кнопка \"Поиск\"",
-                                            Toast.LENGTH_SHORT
-                                        ).show()
+                                        val intent = Intent(context, SearchActivity::class.java)
+                                        context.startActivity(intent)
                                     }
                                 )
 
@@ -161,11 +159,8 @@ class MainActivity : ComponentActivity() {
                                     title = "Настройки",
                                     icon = Icons.Default.Settings,
                                     onClick = {
-                                        Toast.makeText(
-                                            context,
-                                            "Нажата кнопка \"Настройки\"",
-                                            Toast.LENGTH_SHORT
-                                        ).show()
+                                        val intent = Intent(context, SettingsActivity::class.java)
+                                        context.startActivity(intent)
                                     }
                                 )
                             }
