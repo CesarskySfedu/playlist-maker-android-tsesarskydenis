@@ -3,6 +3,7 @@
     <string name="title_activity_search">SearchActivity</string>
     <string name="title_activity_settings">SettingsActivity</string>
 
+
     <!-- Экран поиска -->
     <string name="search_screen_title">Поиск</string>
     <string name="search_field_hint">Поиск</string>
@@ -10,4 +11,29 @@
     <!-- Описания иконок для доступности -->
     <string name="search_clear_description">Очистить поиск</string>
     <string name="search_back_description">Назад</string>
+
+
+    <!-- Экран настроек -->
+    <string name="settings_screen_title">Настройки</string>
+    <string name="settings_back_description">Назад</string>
+
+    <!-- Пункты экрана настроек -->
+    <string name="settings_share">Поделиться приложением</string>
+    <string name="settings_support">Написать в поддержку</string>
+    <string name="settings_agreement">Пользовательское соглашение</string>
+
+    <!-- Ссылка для отправки -->
+    <string name="settings_share_message">Попробуй приложение Playlist Maker!</string>
+
+    <!-- Обратная связь с разработчиками -->
+    <string name="settings_support_email">developer@example.com</string>
+    <string name="settings_support_subject">Сообщение разработчикам Playlist Maker</string>
+    <string name="settings_support_message">Здравствуйте!</string>
+
+    <!-- Ссылка на пользовательское соглашение -->
+    <string name="settings_agreement_url">https://yandex.ru/legal/practicum_offer/</string>
+
+    <!-- Сообщения об ошибках -->
+    <string name="settings_email_error">Почтовое приложение не найдено</string>
+    <string name="settings_agreement_error">Не удалось открыть пользовательское соглашение</string>
 </resources>
