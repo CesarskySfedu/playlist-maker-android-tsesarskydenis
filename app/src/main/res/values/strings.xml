@@ -18,6 +18,7 @@
     <string name="settings_back_description">Назад</string>
 
     <!-- Пункты экрана настроек -->
+    <string name="settings_dark_theme">Тёмная тема</string>
     <string name="settings_share">Поделиться приложением</string>
     <string name="settings_support">Написать в поддержку</string>
     <string name="settings_agreement">Пользовательское соглашение</string>
